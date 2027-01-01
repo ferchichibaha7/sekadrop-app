@@ -19,7 +19,7 @@ Windows may say “Windows protected your PC”, because the app is new and not 
 
 ## Good to know
 
-sekadrop is free, with no account to make, no ads and no tracking. Read the [privacy page](https://sekadev.pages.dev/privacy).
+sekadrop is free, with no account to make and no ads. An anonymous count shows how the app is used, never your files. You can turn it off in the sidebar. Read the [privacy page](https://sekadev.pages.dev/privacy).
 
 Found a problem or have an idea? [Open an issue](https://github.com/ferchichibaha7/sekadrop-app/issues).
 
