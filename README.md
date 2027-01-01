@@ -11,28 +11,11 @@
 
 ## Install
 
-**Windows 10 and 11.** Paste this into PowerShell:
-
-```powershell
-irm https://sekadev.pages.dev/sekadrop.ps1 | iex
-```
-
-**Ubuntu, Debian and similar.** Paste this into Terminal:
-
-```sh
-curl -fsSL https://sekadev.pages.dev/sekadrop.sh | sh
-```
-
-Or get the files from [Releases](https://github.com/ferchichibaha7/sekadrop-app/releases/latest). The commands check the download before they install it.
-
-**Phone, tablet or Mac.** Nothing to install: open [sekadrop.pages.dev](https://sekadrop.pages.dev).
+- **Windows 10 and 11.** Get the `.exe` file from [Releases](https://github.com/ferchichibaha7/sekadrop-app/releases/latest) and open it.
+- **Ubuntu, Debian and similar.** Get the `.deb` file from [Releases](https://github.com/ferchichibaha7/sekadrop-app/releases/latest) and open it.
+- **Phone, tablet or Mac.** Nothing to install: open [sekadrop.pages.dev](https://sekadrop.pages.dev).
 
 Windows may say “Windows protected your PC”, because the app is new and not signed yet. Choose **More info**, then **Run anyway**.
-
-## Remove
-
-- Windows: Settings, Apps, Installed apps, sekadrop, Uninstall.
-- Ubuntu and Debian: `sudo apt remove sekadrop`
 
 ## Good to know
 
